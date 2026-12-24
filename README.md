@@ -14,7 +14,46 @@ Solo creator and indie developer in Taiwan, with a game design degree.
 
 - **[Bluetooth voice chat on an ESP32 board](https://github.com/meta/muse-gadget-sdk/issues/866):** a field report from my hardware project.
 
-## What's next with Grok
-- Grow the Grok Bot team from writing to producing, including driving coding agents such as Claude Code
-- Move game asset and 3D modeling work into Grok Build
-- Build and test the iOS version on Grok's cloud Mac, since I don't own a Mac
+## Next with Grok: a one-person studio, run like a company
+
+I want to treat Grok Bots as coworkers, not as a chat window. I talk to one bot, the **Producer**. It breaks my goal into tasks, hands them to the team leads, and brings me back one report a day. Each team has a lead bot that checks the work before it moves on.
+
+```mermaid
+flowchart TD
+    Me(["Me: vision and final say"]) <--> P["Producer Bot: my single point of contact"]
+    P --> Plan["Planning"]
+    P --> Make["Making"]
+    P --> Ship["Shipping"]
+    Plan --> R["Research team"]
+    Plan --> D["Game design team"]
+    Plan --> S["Story and localization team"]
+    Make --> A["Art team"]
+    Make --> C["Code team"]
+    Make --> U["Audio team"]
+    Ship --> Q["QA team"]
+    Ship --> O["Optimization team"]
+    Ship --> K["Marketing and release team"]
+    Ship --> F["Player feedback team"]
+    F -. what players say .-> P
+```
+
+| Team | What it does |
+| --- | --- |
+| Research | Finds references, studies other games, checks facts before we build |
+| Game design | Turns ideas into rules, levels and task lists |
+| Story and localization | Dialogue, item text, translations |
+| Art | Concepts, textures and 3D assets with Grok Build |
+| Code | Directs Codex and Claude Code on a cloud computer, one task per agent |
+| Audio | Footsteps, doors, creatures, music |
+| QA | Plays every build first and reports crashes and stutters with steps to repeat them |
+| Optimization | Frame rate, load times, and the iOS version on Grok's cloud Mac, since I don't own a Mac |
+| Marketing and release | Trailers, store page, YouTube and Bilibili |
+| Player feedback | Reads comments, drafts replies, sends the useful ones back to the Producer |
+
+**House rules**
+- One owner per task, and no two agents edit the same files at once
+- A team lead reviews the work, then QA tests it, then it ships
+- Anything that spends money, gets published or can't be undone waits for my yes
+- Every decision is written down, so any bot can pick up where another stopped
+
+**Where it stands today:** the writers' room and its release schedule already run on Grok Bots. HELL MOVERS is the first project I'll hand to the full team. The rest of this section is the plan.
