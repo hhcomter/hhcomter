@@ -6,6 +6,7 @@ Solo creator and indie developer in Taiwan, with a game design degree.
 - **Writers' room:** a team of Grok Bots came up with the ideas for EP11, EP12, EP13 and EP15 of my AI-made web drama on Bilibili, an office comedy starring AI models as coworkers. They also run its release schedule.
 - **Game brainstorming:** I use Grok to work through ideas for my games.
 - **Bots that wake up on their own:** my Grok Bots are connected to a GitHub project by webhook. They sleep until something needs them, such as a failed check or a finished build, and then report to me. Tested end to end on a small practice game.
+- **iOS builds on Grok's cloud Mac:** I have built an iOS app on it and installed it on my iPhone.
 
 ## What I'm making
 - **AI web drama** (in Chinese), ideas by my Grok Bot team, produced with Muse: [EP11](https://www.bilibili.com/video/BV1jnUEzHEPn/), [EP12](https://www.bilibili.com/video/BV1C3UnzKEa9/), [EP13](https://www.bilibili.com/video/BV1r1Uxz7Eef/), [EP15](https://www.bilibili.com/video/BV1SeSwzhEad/)
@@ -49,7 +50,7 @@ flowchart TD
 | Code | Directs Codex and Claude Code on a cloud computer, one task per agent |
 | Audio | Footsteps, doors, creatures, music |
 | QA | Plays every build first and reports crashes and stutters with steps to repeat them |
-| Optimization | Frame rate, load times, and the iOS version on Grok's cloud Mac, since I don't own a Mac |
+| Optimization | Frame rate, load times, and the iOS version on Grok's cloud Mac |
 | Marketing and release | Trailers, store page, YouTube and Bilibili |
 | Player feedback | Reads comments, drafts replies, sends the useful ones back to the Producer |
 
