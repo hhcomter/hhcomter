@@ -1,6 +1,10 @@
 # Hi, I'm KOUKOU
 
-Solo creator and indie developer in Taiwan, with a game design degree.
+Solo creator and indie developer in Taiwan, with a game design degree. 
+
+## Open-source project
+
+**Creator of [KouFlow](https://github.com/hhcomter/KouFlow)** — An open-source, Chinese-first AI workflow built around three simple commands: **Kou, Go, Rush**. Designed to turn ideas into verified results with less friction and smarter agent collaboration.
 
 ## How I use Grok
 - **Writers' room:** a team of Grok Bots came up with the ideas for EP11, EP12, EP13 and EP15 of my AI-made web drama on Bilibili, an office comedy starring AI models as coworkers. They also run its release schedule.
