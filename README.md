@@ -1,30 +1,48 @@
 # Hi, I'm KOUKOU
 
-Solo creator and indie developer in Taiwan, with a game design degree. 
+I'm a game designer and solo creator from Taiwan. I work with AI agents to build games in Godot, then playtest the results myself. I’m interested in what a one-person game studio can do when its agents work like a real development team.
 
-## Open-source project
+[![KOUKOU — HELL MOVERS and Lily's Not Home, real in-game screenshots](portfolio/game-showcase.png)](https://x.com/hhcom4516/status/2139163637055095168)
 
-**Creator of [KouFlow](https://github.com/hhcomter/KouFlow)** — An open-source, Chinese-first AI workflow built around three simple commands: **Kou, Go, Rush**. Designed to turn ideas into verified results with less friction and smarter agent collaboration.
+<p align="center">
+  <a href="https://x.com/hhcom4516/status/2139163637055095168"><strong>▶ Watch both games in action</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/hhcomter/KouFlow"><strong>Explore KouFlow</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://x.com/hhcom4516"><strong>Find me on X</strong></a>
+</p>
 
-## How I use Grok
-- **Writers' room:** a team of Grok Bots came up with the ideas for EP11, EP12, EP13 and EP15 of my AI-made web drama on Bilibili, an office comedy starring AI models as coworkers. They also run its release schedule.
-- **Game brainstorming:** I use Grok to work through ideas for my games.
-- **Bots that wake up on their own:** my Grok Bots are connected to a GitHub project by webhook. They sleep until something needs them, such as a failed check or a finished build, and then report to me. Tested end to end on a small practice game.
-- **iOS builds on Grok's cloud Mac:** I have built an iOS app on it and installed it on my iPhone.
+## The games I'm building
 
-## What I'm making
-- **AI web drama** (in Chinese), ideas by my Grok Bot team, produced with Muse: [EP11](https://www.bilibili.com/video/BV1jnUEzHEPn/), [EP12](https://www.bilibili.com/video/BV1C3UnzKEa9/), [EP13](https://www.bilibili.com/video/BV1r1Uxz7Eef/), [EP15](https://www.bilibili.com/video/BV1SeSwzhEad/)
-- **HELL MOVERS:** a 3D physics comedy-horror game in Godot 4 about the most unreliable moving company in hell. From first demo to v2.37 in four days, aiming for Steam. Watch the [reveal trailer](https://www.youtube.com/watch?v=mKVJP7cqhTw).
+| HELL MOVERS | HELL OF A START: Lily's Not Home |
+|:---|:---|
+| **Physics-based comedy horror** | **AI-driven horror sandbox** |
+| You're an employee of the most unreliable moving company in hell. Move furniture, work with unpredictable coworkers, and discover what's really going on behind the job. | Watch Lily and the creatures around her make their own decisions in a procedurally generated house. Experiment with their behavior, physics and real-time destruction. |
+| Godot 4 · 3D · PC · Steam planned | Godot 4 · 3D · Windows and iOS builds |
+| **[▶ Watch the reveal trailer](https://www.youtube.com/watch?v=mKVJP7cqhTw)** | **[▶ Watch actual gameplay](https://x.com/hhcom4516/status/2139153819900826105)** |
 
-  [![Watch the HELL MOVERS reveal trailer](hell-movers-trailer-cover.jpg)](https://www.youtube.com/watch?v=mKVJP7cqhTw)
+Both games are playable works in progress. I'm responsible for their design, creative direction and playtesting. My agents help with code, art, research, debugging and iteration.
 
-- **HELL OF A START: Lily's Not Home:** a second game set in the same world, also in Godot 4. Version 3.3 was built for Windows and iOS on December 27, 2026.
+## KouFlow — my open-source agent workflow
 
-- **[Bluetooth voice chat on an ESP32 board](https://github.com/meta/muse-gadget-sdk/issues/866):** a field report from my hardware project.
+**[github.com/hhcomter/KouFlow](https://github.com/hhcomter/KouFlow)**
 
-## Building with Grok: a one-person studio, run like a company
+KouFlow started because I wanted agents to stop repeating work, wasting tokens and claiming success without testing. Three simple commands — **Kou, Go, Rush** — help them understand the goal, choose the right workflow, collaborate and verify the result.
 
-I want to treat Grok Bots as coworkers, not as a chat window. I talk to one bot, the **Producer**. It breaks my goal into tasks, hands them to the team leads, and brings me back one report a day. Each team has a lead bot that checks the work before it moves on.
+It's Chinese-first and designed to work across different AI coding tools.
+
+## What I'm testing with AI agents
+
+- **Game development:** I want to try Grok 5 on my actual projects, especially rendering, physics, autonomous NPCs, optimization and long-running coding tasks.
+- **A small agent team:** GitHub webhooks wake my Grok Bots when a check fails or a build finishes. On a practice project, two tasks went from open to merged in about 4.5 minutes without manual coding.
+- **Cloud Mac:** I built an iOS app using Grok's cloud Mac and installed it on my iPhone.
+- **AI web drama:** Grok Bots help run a writers' room and release schedule; produced with Muse. Watch [EP11](https://www.bilibili.com/video/BV1jnUEzHEPn/), [EP12](https://www.bilibili.com/video/BV1C3UnzKEa9/), [EP13](https://www.bilibili.com/video/BV1r1Uxz7Eef/) and [EP15](https://www.bilibili.com/video/BV1SeSwzhEad/).
+- **Hardware:** [Bluetooth voice chat on an ESP32 board](https://github.com/meta/muse-gadget-sdk/issues/866).
+
+<details>
+<summary><strong>My longer-term plan: a one-person studio, run like a company</strong></summary>
+
+I want to treat agents as coworkers. I talk to one producer, who turns my goals into work for the teams and brings back results. Each team has a lead that reviews work before it ships. The diagram is the plan, not a claim that all ten teams are already live.
 
 ```mermaid
 flowchart TD
@@ -68,3 +86,17 @@ flowchart TD
 - **Running:** the writers' room and its release schedule.
 - **Tested:** on a small practice game, two task tickets went from open to merged in about four and a half minutes with nobody touching them. Coding agents made the changes, automatic checks approved them, and my Grok Bots were notified when the work was ready.
 - **Next:** bring my real games into the same pipeline, starting with Lily's Not Home. The full team above is still the plan.
+
+</details>
+
+---
+
+## 中文介紹
+
+我是 KOUKOU，來自台灣的遊戲企劃與獨立創作者。我負責遊戲設計、創意方向及實際試玩，透過多個 AI agent 協作完成開發。
+
+- **[地獄搬家王｜HELL MOVERS](https://www.youtube.com/watch?v=mKVJP7cqhTw)**：3D 物理搬家與喜劇恐怖遊戲。玩家加入地獄最不靠譜的搬家公司，與同事一起搬運、探索背後的故事。
+- **[天崩開局：莉莉不在家｜Lily's Not Home](https://x.com/hhcom4516/status/2139153819900826105)**：恐怖沙盒，莉莉與怪物具備自主行為，搭配程序生成房屋、物理互動與即時破壞。
+- **[KouFlow｜KOU 流](https://github.com/hhcomter/KouFlow)**：我開源的 AI 工作流程，目標是減少無效工作和 Token 消耗，讓 agent 更有效率地協作、驗證成果。
+
+我希望用 Grok 5 接手後續開發，讓它在真正的遊戲專案中面對渲染、效能、物理、NPC 與長任務的挑戰。如果你也在研究這些方向，歡迎在 [X](https://x.com/hhcom4516) 私訊交流。我可以提供更多遊戲影片、試玩版本及設計文件。
