@@ -1,27 +1,68 @@
 # Hi, I'm KOUKOU
 
-I'm a game designer and solo creator from Taiwan. I work with AI agents to build games in Godot, then playtest the results myself. I’m interested in what a one-person game studio can do when its agents work like a real development team.
+I'm a game designer and solo creator from Taiwan. I design, build and playtest games in Godot with the help of AI agents.
 
-[![KOUKOU — HELL MOVERS and Lily's Not Home, real in-game screenshots](portfolio/game-showcase.png)](https://x.com/hhcom4516/status/2139163637055095168)
+<p align="center"><a href="https://x.com/hhcom4516/status/2139163637055095168"><strong>Game demos</strong></a> &nbsp;·&nbsp; <a href="https://github.com/hhcomter/KouFlow"><strong>KouFlow</strong></a> &nbsp;·&nbsp; <a href="https://x.com/hhcom4516"><strong>Find me on X</strong></a></p>
 
-<p align="center">
-  <a href="https://x.com/hhcom4516/status/2139163637055095168"><strong>▶ Watch both games in action</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/hhcomter/KouFlow"><strong>Explore KouFlow</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://x.com/hhcom4516"><strong>Find me on X</strong></a>
-</p>
+## Featured games
 
-## The games I'm building
-
-| HELL MOVERS | HELL OF A START: Lily's Not Home |
-|:---|:---|
-| **Physics-based comedy horror** | **AI-driven horror sandbox** |
-| You're an employee of the most unreliable moving company in hell. Move furniture, work with unpredictable coworkers, and discover what's really going on behind the job. | Watch Lily and the creatures around her make their own decisions in a procedurally generated house. Experiment with their behavior, physics and real-time destruction. |
-| Godot 4 · 3D · PC · Steam planned | Godot 4 · 3D · Windows and iOS builds |
-| **[▶ Watch the reveal trailer](https://www.youtube.com/watch?v=mKVJP7cqhTw)** | **[▶ Watch actual gameplay](https://x.com/hhcom4516/status/2139153819900826105)** |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.youtube.com/watch?v=mKVJP7cqhTw"><img src="hell-movers-trailer-cover.jpg" alt="HELL MOVERS official reveal trailer" width="100%"></a>
+<h3>HELL MOVERS</h3>
+<p><strong>Physics-based comedy horror</strong></p>
+<p>You're an employee of the most unreliable moving company in hell. Move furniture, work with unpredictable coworkers, and discover what's really going on behind the job.</p>
+<p>Godot 4 · 3D · PC · Steam planned</p>
+<a href="https://www.youtube.com/watch?v=mKVJP7cqhTw"><strong>▶ Watch the official reveal trailer</strong></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://x.com/hhcom4516/status/2139153819900826105"><img src="portfolio/lily-gameplay.png" alt="Lily and a creature in the game, with its AI monitor" width="100%"></a>
+<h3>HELL OF A START: Lily's Not Home</h3>
+<p><strong>AI-driven horror sandbox</strong></p>
+<p>Watch Lily and the creatures around her make their own decisions in a procedurally generated house. Experiment with their behavior, physics and real-time destruction.</p>
+<p>Godot 4 · 3D · Windows and iOS builds</p>
+<a href="https://x.com/hhcom4516/status/2139153819900826105"><strong>▶ Watch actual gameplay</strong></a>
+</td>
+</tr>
+</table>
 
 Both games are playable works in progress. I'm responsible for their design, creative direction and playtesting. My agents help with code, art, research, debugging and iteration.
+
+## Inside HELL MOVERS
+
+The comedy gradually gives way to horror. These are actual shots from the game.
+
+<p align="center">
+<img src="portfolio/hell-movers-gameplay.png" alt="Lily playing HELL MOVERS on a television" width="49%">
+<img src="portfolio/hell-movers-hallway.png" alt="Lily in the candlelit hallway" width="49%">
+</p>
+
+<a href="https://www.youtube.com/watch?v=mKVJP7cqhTw"><img src="portfolio/hell-movers-lighting.jpg" alt="Four real in-game shots of the living room and dark corridors" width="100%"></a>
+
+**[▶ Watch the full PV on YouTube](https://www.youtube.com/watch?v=mKVJP7cqhTw)**
+
+## Inside Lily's Not Home
+
+A little girl, a house that changes, and creatures with their own behavior. The interface lets you watch, change cameras and interact with the simulation.
+
+<p align="center">
+<img src="portfolio/lily-01.jpg" alt="Lily in the dark corridor" width="49%">
+<img src="portfolio/lily-04.jpg" alt="Lily carries a lantern through the house" width="49%">
+<img src="portfolio/lily-physics.jpg" alt="Lily and physical objects in the house" width="49%">
+<img src="portfolio/lily-creature.jpg" alt="A creature encounters Lily in the hallway" width="49%">
+<img src="portfolio/lily-02.jpg" alt="Lily's close-up character and clothing design" width="49%">
+<img src="portfolio/lily-03.jpg" alt="Lily's reaction in the simulation" width="49%">
+</p>
+
+<details open>
+<summary><strong>Character selection, camera modes, direct control and settings</strong></summary>
+
+<img src="portfolio/lily-interface.jpg" alt="Six actual interface screens: gameplay, character selection, camera modes, direct control, settings and tutorial" width="100%">
+
+</details>
+
+**[▶ Watch Lily's actual gameplay](https://x.com/hhcom4516/status/2139153819900826105)** · **[Watch both games in action](https://x.com/hhcom4516/status/2139163637055095168)**
 
 ## KouFlow — my open-source agent workflow
 
